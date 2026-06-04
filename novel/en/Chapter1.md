@@ -22,7 +22,7 @@ The screen was pure black. The green monochrome RGB blend indicating perfect mat
 
 Shuya took a sip of coffee. It was already lukewarm. The office silence wrapped around him. This routine was his everyday. Nothing being wrong was the greatest proof of all.
 
-The radiant heat from the monitors faintly warmed his face. A comfortable temperature. He glanced at the mechanical watch on his left wrist. A SEIKO, his father's keepsake. The time read 10:15 PM.
+The radiant heat from the monitors faintly warmed his face. A comfortable temperature. He glanced at the mechanical watch on his left wrist. A SEIKO, his father's keepsake—thirty years at an audit firm, never missed a discrepancy, he used to say. The time read 10:15 PM.
 
 "...Two more files, then I'll call it a night."
 
@@ -74,7 +74,7 @@ A line existing only in the old system's PDF, born of the migration process. Twe
 
 But Shuya's eyes said otherwise.
 
-## Scene 3: Raising the Magnification
+## Scene 2: Raising the Magnification
 
 Shuya pushed the magnification further. Each time his finger hit Ctrl++, SkiaSharp's tile rendering updated the display. At the corner of the screen, coordinates and current magnification overlaid in white text. 8192 percent. 16384 percent. Then the limit: 25600 percent—two hundred and fifty-six times.
 
@@ -84,7 +84,7 @@ It was not anti-aliasing bleed. Not incidental artifacts from rendering engine d
 
 Shuya overlaid the physical grid. Micrometer-precision grid lines traced across the screen. He confirmed numerically that the auto-calibration was functioning correctly. The DPI scaling factor was calculated accurately to the fourth decimal place.
 
-The line's thickness was exactly one micrometer in absolute coordinates.
+The line's displacement from the integer grid was exactly one micrometer in absolute coordinates—a deviation no auto-threshold would flag.
 
 He leaned back in his chair. The monitor's radiant heat faintly touched his face. The temperature that had felt comfortable moments ago was now unpleasant. His fingers resting on the keyboard trembled slightly.
 
@@ -94,7 +94,7 @@ But the visual layer had captured it. That one-pixel gap. The gap that auto-judg
 
 Shuya took three snapshots. The XOR composite image. A capture with the physical grid overlaid. The auto-calibration log screen.
 
-## Scene 4: Confirmation and Denial
+## Scene 3: Confirmation and Denial
 
 11:30 PM. Shuya picked up his phone. He stared at the name "WASHIZU Keigo" on the screen for a few seconds, then pressed the call button. After three rings, a sleepy voice answered.
 
@@ -130,7 +130,7 @@ After confirming the backup was complete, he put the USB in his pocket. Then he 
 
 It was bitter. Completely cold.
 
-## Scene 5: Reunion with Mikoto
+## Scene 4: Reunion with Mikoto
 
 Past midnight. A late-night café on a side street one block from the Otemachi intersection. Shuya and one other customer were the only ones inside. Background jazz piano faintly vibrated the air.
 
@@ -170,7 +170,7 @@ Shuya didn't answer. Instead, he rolled the USB drive across the table with his 
 
 Ten minutes to one AM. Outside the window, a salaryman who had missed the last train was trying to hail a taxi. An everyday scene. But inside Shuya, something had already begun to move.
 
-## Scene 6: The Way Home
+## Scene 5: The Way Home
 
 On the Metropolitan Expressway. Shuya gripped the steering wheel, watching the succession of streetlights flow past. Wiper streaks traced arcs across the windshield. The faint smell of rain that had fallen during the day rose from the asphalt, carried into the car by the air conditioning.
 

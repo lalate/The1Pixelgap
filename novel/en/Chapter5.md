@@ -10,7 +10,7 @@ Mikoto's shared office was littered with documents and empty coffee cups. Chen's
 
 Shuya's voice cut through the tired air.
 
-He had opened the cache area of the external HDD. The pile of "evacuated files" discovered in Chapter 4. Among them—not a text file, but a Python script.
+He had opened the cache area of the external HDD. The pile of "evacuated files" left in the cache. Among them—not a text file, but a Python script.
 
 `derive_key.py`
 
