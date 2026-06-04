@@ -24,7 +24,7 @@ Shuya opened the file. Dozens of lines of code. Comments, meticulously detailed.
 # ------------------------------------------------------------
 # derive_key.py
 # Seed = 0.9873
-# Extract 100 txn_id where abs(correlation - 0.9870) < 0.001.
+# Extract 100 txn_id where abs(correlation - 0.9873) < 0.001.
 # Sort by unix_timestamp ASC.
 # For each: concatenate float32(mantissa)[22:0] as little-endian bytes.
 # SHA-256(repr(bytes)).hexdigest()[:48] = vault passphrase.
@@ -77,7 +77,9 @@ Shuya launched VeraCrypt. He selected a single file on the desktop. No filename.
 
 "The key—the same passphrase?"
 
-Shuya nodded, entered the same forty-eight characters into the prompt, and clicked Mount.
+"Chen used the same key generation algorithm for both vaults. As an invitation—for whoever reached this far."
+
+Shuya entered the same forty-eight characters into the prompt and clicked Mount.
 
 A few seconds of loading. The progress bar ticked right.
 
@@ -156,7 +158,7 @@ Mikoto leaned over his shoulder.
 
 "An experimental feature. I read about it once in R&D documentation. An endpoint for accepting external verification requests—"
 
-Shuya opened a terminal on Chen's laptop and typed without hesitation. A single curl command.
+Shuya opened a terminal on Chen's laptop. The MCP port was running on the R&D server—Chen's machine maintained a persistent SSH tunnel to it. He typed without hesitation. A single curl command.
 
 `$ curl http://localhost:8091/calibration/poll`
 
@@ -187,7 +189,7 @@ Shuya didn't answer. Instead, he opened an editor. Raw hex. The binary streamed 
 
 "Record all inputs and outputs, keep them replayable at any time. That's the chief engineer's philosophy. Which means—the format should be guessable."
 
-He began typing. Assumed the IO layer wrapping structure. Parsed headers. Offsets. Data lengths. Timestamps. Checksums. The chief engineer's coding patterns flowed through his mind.
+He began typing. Assumed the IO layer wrapping structure. Parsed headers. Offsets. Data lengths. Timestamps. Checksums. The chief engineer's coding patterns—magic number 0xE0E0 for variable-length headers, Unix64 for timestamps, CRC32C for checksums—each fragment matched the design documents he'd seen during beta testing. Once the pattern was clear, writing the parser was straightforward.
 
 One hour. Two hours.
 
@@ -351,6 +353,8 @@ The system administrator nodded.
 
 "R&D had experimentally implemented a port on the Eye of God to accept external verification requests. Traces of Chen remotely monitoring calibration values through this port are recorded in the logs."
 
+"The MCP port's access logs show regular polling under Chen's credentials—on the night Mr. Kiryu discovered that line through XOR composite, someone checked the logs through this port thirty minutes later."
+
 Shuya scrolled through the log list on the tablet. From the first alteration two years ago to his own verification a week ago. Every single operation recorded, not a single second missing. He had already seen this sight. But confirming it in an official setting gave it a different weight.
 
 Silence fell over the meeting room.
@@ -421,7 +425,7 @@ It read:
 
 **"Cybuster Systems Sues Former CFO—Payment Fraud"**
 
-The article body was barely ten lines. Chen had been detained in a certain country on suspicion of international financial crimes. Extradition to Japan was being considered. Cybuster Systems' stock had fallen 15 percent from the previous day.
+The article body was barely ten lines. Chen had been detained in a certain country on suspicion of international financial crimes. Local authorities were said to have acted as part of an Interpol-coordinated international investigation. Extradition to Japan was being considered. Cybuster Systems' stock had fallen 15 percent from the previous day.
 
 Shuya took a sip of coffee. Bitterness spread slowly across his tongue.
 
@@ -502,6 +506,10 @@ But he was aware that something inside him had changed slightly.
 His sensitivity to dissonance. The nose for the tiny gaps between the surface of data and what lay beneath. That sense was different from before.
 
 He closed XOR composite mode with the mouse. The screen returned to the standard monitoring view.
+
+Before him, the monitor displayed a monochrome green RGB blend.
+
+Nothing. And that was fine.
 
 And he began typing.
 

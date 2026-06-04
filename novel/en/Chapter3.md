@@ -64,7 +64,7 @@ Shuya slowly shook his head.
 
 A pen was placed on the desk. The cheap plastic sound echoed in the quiet room.
 
-Shuya signed the document. His hand writing his own name looked strangely like someone else's. Across the table, Washizu's fingers were pressed against the edge—the nails white at the tips. He was holding the table as if steadying himself.
+Shuya signed the document. His hand writing his own name looked strangely like someone else's. Across the table, Washizu's fingers were pressed against the edge—the nails white at the tips. He was holding the table as if steadying himself. For an instant, Washizu's eyes wavered, as if he was about to say something—then he shut his mouth, swallowing the words.
 
 As he was leaving the conference room, Washizu said in a low voice:
 
