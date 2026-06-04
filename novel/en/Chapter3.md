@@ -64,7 +64,7 @@ Shuya slowly shook his head.
 
 A pen was placed on the desk. The cheap plastic sound echoed in the quiet room.
 
-Shuya signed the document. His hand writing his own name looked strangely like someone else's.
+Shuya signed the document. His hand writing his own name looked strangely like someone else's. Across the table, Washizu's fingers were pressed against the edge—the nails white at the tips. He was holding the table as if steadying himself.
 
 As he was leaving the conference room, Washizu said in a low voice:
 
@@ -83,6 +83,8 @@ But this time was different.
 Shuya gripped the USB drive in his pocket. The hard feel transmitted to his fingertips.
 
 This time, he wouldn't run.
+
+He walked to the office entrance. The security guard at the front desk glanced up from his monitor. His eyes drifted to Shuya's coat pocket—the slight bulge of the USB drive. Shuya's steps faltered for a fraction of a second. The guard stared at him. Then, without a word, he nodded and looked back at his screen. Shuya pushed through the glass doors. Outside, the damp morning air hit his face. Only then did he realize he had been holding his breath.
 
 ## Scene 3: Offline Strategy Meeting
 
@@ -257,6 +259,8 @@ The PDF amount alterations were a secondary operation to make the forms "appear 
 
 This fraud would never have come to light.
 
+Before closing the session, Shuya loaded a saved IO log into the replay tool. The screen flickered—and the log regenerated the XOR composite sequence frame by frame. The red line appeared at the same offset, the same intensity. The system had recorded the world as it was, and the world confirmed what it said.
+
 Shuya leaned back in his chair. The ceiling fluorescent lights were dazzling. For the first time in three days, he exhaled deeply.
 
 "This isn't the end."
@@ -274,3 +278,5 @@ Mikoto raised her coffee cup. Steam swayed whitely in the monitor light.
 Shuya opened a new text file. The filename was a single character.
 
 "—'E'"
+
+Beyond the window, the neon signs of late-night Shibuya flickered in the rain. The door had been open. The laptop had been waiting. It didn't feel like a breakthrough. It felt like an invitation.

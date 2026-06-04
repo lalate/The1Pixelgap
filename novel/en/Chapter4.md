@@ -54,6 +54,14 @@ Shuya opened a map app. Confirming the location of the Chiba data center. An hou
 
 "I'm going now."
 
+As he reached for the door, a notification pinged on his phone. A system message from the company HR portal: his suspension had been extended by another week. Effective immediately. No reason given. Washizu's name was in the approval field.
+
+"Washizu?" Mikoto asked, reading over his shoulder.
+
+"He just bought me more time to finish this without anyone wondering where I am."
+
+She said nothing.
+
 "Wait. What about security?"
 
 "Mishima got me Chen's employee ID number. It should get me through the entry gate."
@@ -147,7 +155,7 @@ C-12. Northeast corner.
 
 He walked. He checked the tablet again — still green. Chen had controlled the Eye of God's tolerance down to the micrometer. Now he was doing the same thing — playing by Chen's rules, on Chen's board.
 
-It struck him. This was the three-layer structure, reenacted — the camera XOR hack was layer one (visual), the encrypted laptop's analysis was layer two (logical), and the evidence waiting to be uncovered through the chief engineer's IO philosophy was layer three. That night at the café, he had explained this theory to Mikoto. Now he was walking it, step by step, down this corridor.
+He had explained this theory to Mikoto at the café. Now his footsteps mapped it through the corridor: the camera XOR hack above him was layer one (visual), the encrypted laptop ahead was layer two (logical), the evidence waiting at the end—layer three. The chief had designed it so that every layer was independently verifiable. Shuya wasn't just retracing Chen's steps. He was walking through the architecture itself.
 Only his own footsteps echoed in the silent corridor. The air conditioning breeze chilled the back of his neck. Beneath it, the hum of cooling fans and the whir of HDD seeks beat a steady rhythm—the same rhythm Chen had listened to, night after night.
 
 He stood before rack C-12. Bottom shelf. Peering into the darkness, he could see it—a notebook PC, hidden among the cabling. Next to it, a piece of paper lay folded. A printout. He slid that into the bag as well.
@@ -164,7 +172,7 @@ The footsteps stopped in front of C-12.
 
 Shuya held his breath. His arms tightened around the bag. Sweat ran down his back.
 
-Several seconds of silence. The guard seemed to be checking something. Then—the footsteps moved away again.
+A radio crackled—"Control to third floor, any activity?" A pause. The guard's voice, close enough to feel the vibration: "Negative. All clear." A boot scuffed the floor. Then the footsteps retreated.
 
 Shuya slowly exhaled. He could feel his fingertips trembling.
 
@@ -204,4 +212,4 @@ Chen had fled. But the evidence remained.
 
 "—It's not over yet."
 
-Shuya said quietly.
+Shuya said quietly. The laptop's power LED pulsed in the dark cabin—a steady blue blink. A single pixel of light, refusing to go out.
