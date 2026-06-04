@@ -142,7 +142,7 @@ Anger seeped into Mikoto's voice.
 
 Shuya zoomed in on the screenshot again. Pushed it to the limit.
 
-His left hand's fingers unconsciously sought the watch crown. Started to turn it backward—then stopped. His finger paused on the trackpad.
+His left hand's fingers unconsciously sought the watch crown. Started to turn it backward—then stopped. His finger paused on the trackpad. He no longer needed to reverse-wind his father's watch.
 
 In the bottom-right corner. Almost lost in the noise. A faint string of characters.
 

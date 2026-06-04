@@ -40,7 +40,7 @@ But just as he was about to speak, Washizu said first:
 
 "Kiryu. I'm saying this for your own good."
 
-Washizu's eyes seemed genuinely worried for Shuya. But beneath them, Shuya could see the self-preservation of someone trying to protect organizational stability.
+Washizu's eyes seemed genuinely worried for Shuya. But beneath them, Shuya could sense a struggle—the determination to protect the organization warring with a reluctance to look away from the truth.
 
 The IA section only looks at auto-judgment pass/fail results. There's no way the chief engineer would be satisfied with that. Shuya thought it, but didn't say it.
 

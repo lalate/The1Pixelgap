@@ -264,7 +264,7 @@ Shuya paused, then said:
 
 "—Deal."
 
-After hanging up, he sat in the dark for a while. His left hand moved unconsciously, turning the watch crown backward. Free-spinning. The feel of gears with no resistance. He did it three times, then lowered his hand. He rubbed his cold palms against his thighs. The sound of rain tapped against the window glass.
+After hanging up, he sat in the dark for a while. His left hand moved unconsciously, turning the watch crown backward. Free-spinning. The feel of gears with no resistance. The time his father's keepsake marked would never return. He did it three times, then lowered his hand. He rubbed his cold palms against his thighs. The sound of rain tapped against the window glass.
 
 Monitored. His home, his PC, his connection.
 

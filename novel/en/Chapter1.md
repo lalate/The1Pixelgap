@@ -66,7 +66,7 @@ The words escaped him. It happened when the third Ctrl++ pushed the magnificatio
 
 Shuya switched to RGB blend mode. Against a green background—the color indicating matches—a single red line rose sharply into view. RGB blend displays differences that exist only on the Base side in red. Which meant this line did not exist in the new PDF; it existed only in the old one.
 
-He unconsciously raised his left hand and pinched the watch crown between thumb and forefinger. Turned it backward. A faint sensation of spinning freely—reverse winding does nothing on a mechanical watch. But he couldn't stop his fingers. The cold touch of metal reached his fingertips. Beneath his skin, as if responding to the slow pulse of blood, his heartbeat quickened.
+He unconsciously raised his left hand and pinched the watch crown between thumb and forefinger. Turned it backward. A faint sensation of spinning freely—reverse winding does nothing on a mechanical watch. But he couldn't stop his fingers. A keepsake from his father. His fingers still sought the futility of reverse-winding a watch that had only ever marked the truth. The cold touch of metal reached his fingertips. Beneath his skin, as if responding to the slow pulse of blood, his heartbeat quickened.
 
 Not a monitor failure. Not an application bug. The world itself—the data itself—was distorted.
 
