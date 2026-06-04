@@ -289,7 +289,15 @@ The system administrator exhaled slowly.
 
 "—You read that binary without R&D's parser?"
 
-"I inferred the format from the chief engineer's IO layer wrapping principles. The raw hex—"
+Shuya drew a slow breath.
+
+"The chief engineer told me—**'Don't trust the summary data that APIs and tools output. Look at the raw output directly.'**"
+
+The system administrator narrowed his eyes.
+
+"And you—"
+
+"I just followed that principle. Inferred the format from the IO layer wrapping. The raw hex—"
 
 Shuya paused, the faintest trace of a smile forming at the corner of his mouth.
 
@@ -347,7 +355,21 @@ Shuya scrolled through the log list on the tablet. From the first alteration two
 
 Silence fell over the meeting room.
 
-It was Washizu who broke it.
+Shuya reached into his bag and took out a piece of paper. The folded printout he had found next to Chen's laptop at the data center.
+
+He spread it on the table. A hand-drawn diagram of the Eye of God's three-layer structure—Layer 1 (Visual), Layer 2 (Logical). And—the space for Layer 3 was blank.
+
+"—Layer 3 is missing."
+
+Washizu leaned in. The system administrator also looked up from his tablet.
+
+"Chen only knew two of the three layers. He didn't know the third—the IO layer—existed."
+
+Shuya stared at the diagram.
+
+"He thought he was watching from the outside. But in reality—he was the one being recorded by the IO layer. He trusted summary data and never realized the raw data existed."
+
+It was Washizu who broke the silence.
 
 "—The suspension was to protect you."
 

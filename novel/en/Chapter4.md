@@ -146,11 +146,13 @@ Third floor. The corridor was straight, with racks lined up neatly on both sides
 C-12. Northeast corner.
 
 He walked. He checked the tablet again — still green. Chen had controlled the Eye of God's tolerance down to the micrometer. Now he was doing the same thing — playing by Chen's rules, on Chen's board.
+
+It struck him. This was the three-layer structure, reenacted — the camera XOR hack was layer one (visual), the encrypted laptop's analysis was layer two (logical), and the evidence waiting to be uncovered through the chief engineer's IO philosophy was layer three. That night at the café, he had explained this theory to Mikoto. Now he was walking it, step by step, down this corridor.
 Only his own footsteps echoed in the silent corridor. The air conditioning breeze chilled the back of his neck. Beneath it, the hum of cooling fans and the whir of HDD seeks beat a steady rhythm—the same rhythm Chen had listened to, night after night.
 
-He stood before rack C-12. Bottom shelf. Peering into the darkness, he could see it—a notebook PC, hidden among the cabling.
+He stood before rack C-12. Bottom shelf. Peering into the darkness, he could see it—a notebook PC, hidden among the cabling. Next to it, a piece of paper lay folded. A printout. He slid that into the bag as well.
 
-Shuya picked it up. A solid weight. A rugged business model. He placed it in the bag he'd brought and closed the zipper.
+Shuya picked up the laptop. A solid weight. A rugged business model. He placed it in the bag he'd brought and closed the zipper.
 
 That was when he heard it.
 
