@@ -283,3 +283,19 @@ After hanging up, he sat in the dark for a while. His left hand moved unconsciou
 Monitored. His home, his PC, his connection.
 
 But on the flip side—it was proof he was on the right track. No one would bother striking at a pointless investigation.
+
+---
+
+He thought about thresholds.
+
+Pass or fail. Zero or one. The human mind craved that clarity. The AI's verdict of "Pass" was a dispensation—it let the organization sleep soundly, let people stop thinking. But there was no line between normal and abnormal. Only an arbitrary agreement called the "allowable error range," thin as ice.
+
+Chen had slipped hundreds of millions of dollars into that gap. The AI hadn't failed to notice—it had been ordered to look away, following a tolerance someone had preset.
+
+The system answered like never before. But behind each condensed answer, raw IO records—2.81 million of them in the Eye of God alone—stacked like unexamined corpses. That was the weight of the truth that people had chosen not to see.
+
+Some feared AI would one day dominate humanity. The real danger was the opposite: that AI would remain faithfully obedient to human complacency, painting over the world's distortions as "allowable error," while beneath the painted-over pixels, cracks spread beyond repair.
+
+The screen before him showed perfect black. The XOR composite's verdict of "No difference." But in that dark abyss, the next single pixel might already be baring its teeth.
+
+And there was no guarantee the next person to notice it would be another obsessive like him.
