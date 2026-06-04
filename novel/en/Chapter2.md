@@ -16,7 +16,7 @@ Shuya minimized the Eye of God viewer and launched a hex dump tool instead. He o
 
 He focused on the cross-reference table. An index of the PDF's internal structure. He scrolled through the old PDF's table, comparing it visually against the same positions in the new one.
 
-An hour passed. His eyes blurred.
+An hour passed. His eyes blurred. He glanced at his wrist without thinking—his father's mechanical watch showed 1:47 AM. The second hand swept forward, unhurried. He rolled his shoulders and went back to the screen.
 
 Two hours. His neck ached.
 
@@ -28,10 +28,10 @@ Shuya traced the offset. He extracted the raw data of Object 2048 and displayed 
 
 The difference was a single digit in the third decimal place.
 
-Old PDF: 0x0000000A 0x00000003 0x000000E8
-New PDF: 0x0000000A 0x00000003 0x000000E8
+Old PDF: 0A 03 E8 3F
+New PDF: 0A 03 E9 3F
 
-—No, wait. The third byte was subtly different. Old PDF was `0x000000E8`, new PDF was `0x000000E9`. A difference of just one bit. But this corresponded to the trailing bit of an IEEE 754 single-precision floating-point number.
+—No, wait. The third byte was subtly different. Old PDF was `E8`, new PDF was `E9`. A difference of just one bit in the trailing digit of an IEEE 754 single-precision floating-point number—the least significant bit of the mantissa.
 
 A rounding error from fractional processing had been embedded here.
 
@@ -90,6 +90,8 @@ Mikoto began.
 Shuya set down the whiteboard marker.
 
 "A momentary time lag in payment queries running tens of thousands of times per second. In that gap, floating-point rounding errors occur. IEEE 754 single-precision floating-point numbers have limited representable digits. Especially in calculations with many decimal places, like currency, trailing-bit rounding happens frequently."
+
+"The middleware uses a pool of worker threads," Shuya added, drawing a diagram on the board. "A 3ms delay re-routes the query to a different thread. Each thread's FPU carries slightly different rounding residues from prior operations. The delay doesn't create the error—it biases which thread handles it, and with it, the direction of the truncation."
 
 "And they delay queries intentionally to create timing where rounding is more likely to occur."
 
