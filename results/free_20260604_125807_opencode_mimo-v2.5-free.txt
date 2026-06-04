@@ -1,0 +1,6 @@
+Model: opencode/mimo-v2.5-free
+Exit: 0  Time: 18.2s
+Session: ses_16f383577ffeq4tZcd8PC6zOOg
+============================================================
+
+Hello from mimo-v2.5-free!

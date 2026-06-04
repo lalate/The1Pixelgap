@@ -1,0 +1,6 @@
+Model: opencode/deepseek-v4-flash-free
+Exit: 0  Time: 14.9s
+Session: ses_16f383558ffeAIFaHK6aBxaD0A
+============================================================
+
+hello from deepseek-v4-flash-free.
