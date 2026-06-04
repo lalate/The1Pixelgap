@@ -76,7 +76,15 @@ Shuya nodded briefly.
 
 "Security?"
 
-"From midnight, for thirty minutes, the surveillance cameras switch to loop recording for system maintenance. Mishima confirmed it. The time window is limited."
+"Four cameras. Frame-difference XOR detection — same algorithm as the Eye of God."
+Mikoto was already typing on her laptop.
+"I can tap into the camera stream remotely. I'll adjust your movement to stay within the background noise tolerance in real time."
+"—You can do that?"
+"Just replicating what Chen did."
+She turned the screen toward him. A UI showing his visibility status — a gauge from green to yellow to red.
+"This is your visibility rate. Green means invisible to the AI. Yellow — caution. Red — stop immediately."
+"How long?"
+"Thirty minutes. Beyond that, the statistical noise exceeds the threshold."
 
 ## Scene 3: Infiltrating the Data Center
 
@@ -90,7 +98,11 @@ Shuya sat in the passenger seat of Mikoto's car. The engine was off. Inside the 
 
 "Will the ID number work?"
 
-"According to Mishima, it hasn't been deactivated yet. Chen fled, but the internal procedures haven't caught up—Mishima confirmed it discreetly."
+"According to Mishima, it hasn't been deactivated yet. More than that—Chen accessed the ID management system right before his departure and extended his own card's validity."
+Mikoto frowned.
+"…Not to delete it?"
+"No. To leave it active."
+Shuya said nothing more. At the edge of his mind, a nameless unease snagged—as if he were being invited.
 
 Mikoto displayed the data center floor plan on her notebook screen.
 
@@ -112,21 +124,29 @@ The guard scanned the ID. A moment's pause. The terminal in the booth emitted an
 
 —It went through.
 
+Too smooth. Far too smooth.
+Shuya felt a flicker of unease. Chen had fled. A man on the run doesn't leave his ID deliberately active—unless he wanted someone to follow.
+No. He shook the thought away. Focus on what's in front of you.
+
 "Go ahead. IT asset check, right? The third-floor guest lock can be opened with this card."
 
 "Thank you."
 
 Shuya said, keeping his voice as calm as possible. The gate opened. He slipped through the gap into the building.
 
+He took a small tablet from his pocket. On the screen, Mikoto's feed — visibility rate: green. Within the threshold. He put it away and headed for the elevator.
+
 The entrance hall had only the minimum lighting. Sterile white walls. The floor was anti-static resin. The low hum of the air conditioning accumulated from the ceiling.
 
 He took the elevator and pressed the third floor. The doors closed. In the small box, only the sound of his own breathing echoed.
 
 Third floor. The corridor was straight, with racks lined up neatly on both sides. Blue LED blinks flickered like stars in the dimness.
+—Only those blinking at a specific frequency were Chen's markers.
 
 C-12. Northeast corner.
 
-He walked. Only his own footsteps echoed in the silent corridor. The air conditioning breeze chilled the back of his neck.
+He walked. He checked the tablet again — still green. Chen had controlled the Eye of God's tolerance down to the micrometer. Now he was doing the same thing — playing by Chen's rules, on Chen's board.
+Only his own footsteps echoed in the silent corridor. The air conditioning breeze chilled the back of his neck. Beneath it, the hum of cooling fans and the whir of HDD seeks beat a steady rhythm—the same rhythm Chen had listened to, night after night.
 
 He stood before rack C-12. Bottom shelf. Peering into the darkness, he could see it—a notebook PC, hidden among the cabling.
 
@@ -136,7 +156,7 @@ That was when he heard it.
 
 Footsteps from the far end of the corridor.
 
-Shuya instinctively pressed himself into the shadow of the rack. His heart pounded behind his ears. The footsteps approached. A single person. A security patrol?
+Shuya killed the tablet's power instantly. Any light leak would give him away. He pressed himself into the shadow of the rack. His heart pounded behind his ears. The footsteps approached. A single person. A security patrol?
 
 The footsteps stopped in front of C-12.
 

@@ -10,29 +10,80 @@ Mikoto's shared office was littered with documents and empty coffee cups. Chen's
 
 Shuya's voice cut through the tired air.
 
-He had opened the cache area of the external HDD. The pile of "evacuated files" discovered in Chapter 4. Among them, a text file with a name easy to overlook.
+He had opened the cache area of the external HDD. The pile of "evacuated files" discovered in Chapter 4. Among them—not a text file, but a Python script.
 
-`recovery_key_backup.txt`
+`derive_key.py`
 
-"—No way."
-
-He opened the file. Forty-eight alphanumeric characters. The BitLocker recovery key.
-
-"Left in the staging directory."
-
-"So he encrypted it—but forgot to delete the temp file he used before executing?"
+"A script...?"
 
 Mikoto peered at the screen from behind Shuya.
 
-"Chen was cautious. But he wasn't perfect. So focused on building the great wall of encryption that he forgot to delete a single file at his feet."
+Shuya opened the file. Dozens of lines of code. Comments, meticulously detailed.
 
-"—He's only human."
+```python
+# ------------------------------------------------------------
+# derive_key.py
+# Seed = 0.9873
+# Extract 100 txn_id where abs(correlation - 0.9870) < 0.001.
+# Sort by unix_timestamp ASC.
+# For each: concatenate float32(mantissa)[22:0] as little-endian bytes.
+# SHA-256(repr(bytes)).hexdigest()[:48] = vault passphrase.
+# ------------------------------------------------------------
+```
 
-Shuya typed the forty-eight characters and pressed Enter.
+Mikoto caught her breath.
+
+"This—"
+
+"Chen left it," Shuya said. "A vault that only he could open. But he designed the key to be computable—from his own crime data."
+
+"So the seed value in this script—"
+
+"—0.9873."
+
+Shuya pointed at the edge of the monitor. The correlation coefficient they had calculated in Chapter 2. The number representing the statistical match between delayed transactions and falsified forms.
+
+"He knew what he was leaving behind. He knew that anyone who followed him this far would understand what that number meant."
+
+Mikoto nodded slowly.
+
+"—'If you can reach this far, prove you can open it.' Is that it?"
+
+Shuya typed the command to execute the script.
+
+`$ python3 derive_key.py --csv ./financial_logs/`
+
+A few seconds of silence. The cursor blinked.
+
+And then—forty-eight alphanumeric characters appeared on screen.
+
+"—Got it."
+
+He copied the string and pasted it into the BitLocker recovery key input field. Pressed Enter.
 
 The screen flickered for a moment—and the desktop appeared.
 
-A plain blue wallpaper. Only a handful of icons. A financial logs folder. A scripts folder. And one unnamed folder.
+A plain blue wallpaper. Only a handful of icons. One of them caught his eye.
+
+`VeraCrypt`
+
+"—It's not over yet?"
+
+Mikoto muttered under her breath.
+
+Shuya launched VeraCrypt. He selected a single file on the desktop. No filename. No extension. Only a timestamp.
+
+"A container file. Encrypting the whole OS wasn't enough—he locked the evidence in another vault on top of it."
+
+"The key—the same passphrase?"
+
+Shuya nodded, entered the same forty-eight characters into the prompt, and clicked Mount.
+
+A few seconds of loading. The progress bar ticked right.
+
+—Mounted.
+
+A drive appeared. Inside, three neatly organized folders—a financial logs folder, a scripts folder, and one unnamed folder.
 
 Shuya opened the financial logs folder.
 
@@ -48,9 +99,30 @@ Shuya opened the scripts folder. A dozen or so Python scripts. Each one meticulo
 
 And then—he opened the unnamed folder.
 
-Inside was a single image file.
+Inside were two files: an image file and a text file named `READ_ME.txt`. Shuya opened the text file first.
 
-PNG format. No filename, only a date timestamp. Shuya opened it.
+---
+
+*Shuya Kiryu——*
+*
+*If you're reading this, my assumption was correct.*
+*
+*Leaving the ID card was no accident.*
+*It was an invitation—to guide you here.*
+*Seed 0.9873. The moment you understood what that number meant, you were already part of my game.*
+*
+*All the evidence is here. Enjoy yourself.*
+*
+*——E.C.*
+
+---
+
+Mikoto peered at the screen from behind him.
+"…What is this?"
+"An invitation."
+Shuya's voice was quiet.
+"Chen knew—from the start—that someone would come here."
+He closed the text file and opened the other one. A PNG format image, no filename, only a timestamp.
 
 On the screen appeared—a screenshot of VisualPdfDiff's auto-calibration settings screen.
 
@@ -68,15 +140,82 @@ Anger seeped into Mikoto's voice.
 
 "Exactly. He knew precisely the 'blind spot' range of the Eye of God and altered the data within it. The system reports 'No issues.' Humans trust that. A perfect scheme."
 
-Shuya took his hands off the keyboard.
+Shuya zoomed in on the screenshot again. Pushed it to the limit.
 
-The monitor's glow lit his face. Three days of fatigue had finally settled on his shoulders.
+His left hand's fingers unconsciously sought the watch crown. Started to turn it backward—then stopped. His finger paused on the trackpad.
 
-"—But it's over."
+In the bottom-right corner. Almost lost in the noise. A faint string of characters.
+
+`MCP: localhost:8091/calibration/poll`
+
+"—What's this?"
+
+Mikoto leaned over his shoulder.
+
+"An MCP port? The Eye of God had one?"
+
+"An experimental feature. I read about it once in R&D documentation. An endpoint for accepting external verification requests—"
+
+Shuya opened a terminal on Chen's laptop and typed without hesitation. A single curl command.
+
+`$ curl http://localhost:8091/calibration/poll`
+
+A response came back.
+
+```json
+{
+  "status": "active",
+  "log_index": "/var/eye-of-god/logs/",
+  "entries_since": "2024-03-01T00:00:00Z",
+  "total_entries": 2814734
+}
+```
+
+"—Logs?"
+
+There was a tremor in Mikoto's voice.
+
+Shuya stared at the response. Not just pass/fail results—every single processing event, saved as a log file. Two years' worth. 2.8 million entries.
+
+He traced the storage path. A shadow directory on the R&D server. Ran ls. A list of files appeared—extension `.eol`.
+
+"Proprietary format. R&D's own compression—"
+
+"Can you open it?"
+
+Shuya didn't answer. Instead, he opened an editor. Raw hex. The binary streamed across the monitor.
+
+"Record all inputs and outputs, keep them replayable at any time. That's the chief engineer's philosophy. Which means—the format should be guessable."
+
+He began typing. Assumed the IO layer wrapping structure. Parsed headers. Offsets. Data lengths. Timestamps. Checksums. The chief engineer's coding patterns flowed through his mind.
+
+One hour. Two hours.
+
+Mikoto stayed silent, making coffee. Only the steam rose in the quiet room.
+
+At the third hour—the console displayed the first parsed entry.
+
+`[2024-03-01 00:00:00.000] XOR_COMPARE | BASE: OLD | TARGET: NEW | RESULT: PASS`
+
+The date perfectly matched when Chen had first begun altering PDFs.
+
+"—No way."
+
+Mikoto's voice was hoarse.
+
+"That log—it's been there—"
+
+"For two years."
+
+Shuya scrolled. Timestamps unbroken, not a single second missing. Every verification process, every raw dataset—right there.
+
+He leaned back in his chair. The ceiling fluorescent lights were dazzling.
+
+"—It's over."
 
 He said.
 
-"It's over now."
+"It's really over now."
 
 ## Scene 2: The Report
 
@@ -90,7 +229,7 @@ He stated his business at reception. No appointment. He just had to show what he
 
 The receptionist, slightly startled, called her supervisor. A few minutes later, Shuya was shown into a meeting room.
 
-He placed three USB drives on the table.
+He placed four USB drives on the table.
 
 The first—all XOR composite image data. The images of that red line Shuya discovered, plus all subsequent verification results.
 
@@ -98,11 +237,13 @@ The second—the PDF structure analysis report. Object tree analysis results via
 
 The third—the absolute coordinate measurement results and the complete DPI normalization log. The 4096% magnified image via SkiaSharp. Evidence of the invisible layer hidden in the physical layer.
 
+The fourth—the complete processing logs the Eye of God had stored over two years. 2.81 million entries discovered through the MCP port. Raw data, decoded by Shuya's own parser.
+
 Plus—a complete clone of Chen's laptop. Financial logs. Backdoor source code. And that screenshot.
 
 "This is my report."
 
-Shuya placed a nearly hundred-page report on the table. The cover simply read: "Eye of God Verification Report."
+Shuya placed a report over a hundred pages on the table. The cover simply read: "Eye of God Verification Report."
 
 In the meeting room were two officials from the Financial Services Agency and one detective from the Tokyo Metropolitan Police's Cyber Crime Division.
 
@@ -128,37 +269,53 @@ The air in the room was heavy with silence and tension.
 
 The system administrator spoke.
 
-"The Eye of God has been storing all processing results since it went into operation."
+"—The Eye of God has been storing all processing results since it went into operation."
 
-Shuya needed a few seconds to process the meaning of those words.
+Shuya nodded calmly.
 
-"—All of them?"
+"I know."
 
-"Yes. All XOR composite images. All auto-calibration measurements. All data extracted by the object inspector. Everything saved as logs with processing timestamps."
+A beat of silence fell across the room. Washizu looked at Shuya. The system administrator's hand paused mid-gesture over the tablet.
 
-He brought up a log list on a tablet. Thousands of entries, arranged neatly in chronological order.
+"...You know?"
 
-The first entry dated back to approximately two years before Shuya joined the company. It perfectly coincided with when Chen had begun altering PDFs.
+"I confirmed it a week ago. The screenshot from Chen's laptop had an MCP endpoint in the corner. I traced it back to the log storage—"
 
-"Why... why did no one notice until now?"
+He looked up.
 
-Shuya's voice trembled slightly.
+"—2.81 million entries. I saw every processing record with my own eyes. The first entry is dated March 1st, two years ago. The same day Chen started altering PDFs."
 
-The system administrator answered quietly.
+The system administrator exhaled slowly.
 
-"Per contract, the Eye of God only outputs 'verification pass/fail' results. The log storage was an R&D internal operational design. IA section only saw 'the auto-judgment results'; they didn't know the stored logs existed."
+"—You read that binary without R&D's parser?"
+
+"I inferred the format from the chief engineer's IO layer wrapping principles. The raw hex—"
+
+Shuya paused, the faintest trace of a smile forming at the corner of his mouth.
+
+"—I looked at it directly."
+
+The system administrator stared at Shuya for a long moment. Then he let out a small laugh.
+
+"...As expected from the chief engineer's protégé."
+
+He operated the tablet and brought up the log list. Thousands of entries in chronological order—the same complete record Shuya had seen.
+
+"You're correct. Per contract, the Eye of God only outputs 'verification pass/fail' results. The log storage was an R&D internal operational design. IA section only saw the auto-judgment results; they didn't know the stored logs existed."
 
 "Furthermore—"
 
-The system administrator continued, manipulating the tablet.
+He continued.
 
 "The logs are saved in R&D's proprietary compressed format. The contents cannot be deciphered without a dedicated parser. IA section was never even provided with that parser. In other words—'it was visible, but unreadable.'"
 
 "Who designed it this way?"
 
+Shuya asked.
+
 "—The chief engineer."
 
-Shuya caught his breath.
+At the answer, Shuya nodded deeply.
 
 The chief engineer. The former mainframe engineer. The man with the philosophy of IO layer wrapping.
 
@@ -172,7 +329,7 @@ Shuya completed the sentence.
 
 "Exactly."
 
-The system administrator's mouth relaxed slightly.
+The system administrator's mouth relaxed again.
 
 "The Eye of God was logging all its processing. The AI auto-judged everything as 'within tolerance.' But—the system itself was recording everything continuously."
 
@@ -185,6 +342,8 @@ Washizu spoke. His voice was hoarse.
 The system administrator nodded.
 
 "R&D had experimentally implemented a port on the Eye of God to accept external verification requests. Traces of Chen remotely monitoring calibration values through this port are recorded in the logs."
+
+Shuya scrolled through the log list on the tablet. From the first alteration two years ago to his own verification a week ago. Every single operation recorded, not a single second missing. He had already seen this sight. But confirming it in an official setting gave it a different weight.
 
 Silence fell over the meeting room.
 
@@ -210,7 +369,7 @@ Shuya couldn't speak. The man who had said in that conference room in Chapter 3 
 
 That was all he could finally get out.
 
-The atmosphere in the room shifted slightly. Shuya turned his gaze back to the tablet, scrolling through the log list. From the first alteration two years ago to his own verification a week ago. Every single operation recorded, not a single second missing.
+The winter sunset cast long shadows across the meeting room. Shuya looked out the window for a moment, then back at the log list.
 
 Chen thought he had fooled the Eye of God. That if he kept within the auto-judgment threshold, no one would notice.
 

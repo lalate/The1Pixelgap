@@ -42,6 +42,8 @@ But just as he was about to speak, Washizu said first:
 
 Washizu's eyes seemed genuinely worried for Shuya. But beneath them, Shuya could see the self-preservation of someone trying to protect organizational stability.
 
+The IA section only looks at auto-judgment pass/fail results. There's no way the chief engineer would be satisfied with that. Shuya thought it, but didn't say it.
+
 Shuya said nothing.
 
 ## Scene 2: Suspension
@@ -110,6 +112,14 @@ Shuya looked up.
 
 "This three-layer structure is based on the chief engineer in R&D's philosophy. Wrap the IO layers, separate each into independently verifiable units. In short—it's designed so you can isolate what happened in which layer. Whether it's a visual anomaly, actual data tampering, or coordinate system error. All provable separately."
 
+Shuya took a breath and continued.
+
+"And—the chief always said: **if you wrap and record the IO layer, you can replay the world anytime.** Which means this system is designed to save not just pass/fail results, but the entire process as logs."
+
+Shuya paused briefly, then continued.
+
+"He also said: **'Someday, the logs themselves will speak.'** At the time, I had no idea what he meant. Now—I think I'm starting to understand, just a little."
+
 "Meaning—"
 
 "If all three layers return the same answer, it's not a coincidence. It's absolute evidence."
@@ -165,6 +175,12 @@ Mishima hesitated for a moment, then traced letters on the table with his finger
 ──E.C.
 
 "Edward Chen. CFO of the Japan office. Ostensibly the driver of the system migration project. What he's doing behind the scenes... that's beyond my knowledge."
+
+Mishima picked up another skewer, narrowing his eyes as if recalling something.
+
+"...Come to think of it, he asked me a strange question once. 'Does the Eye of God only store verification results? Or does it retain the raw data from processing too?' He was oddly insistent about it. Asked me multiple times."
+
+Shuya frowned slightly at the words. But for now, there was more important information. He filed the question away in a corner of his memory and steered the conversation back.
 
 Mikoto spoke.
 

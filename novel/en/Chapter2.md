@@ -141,11 +141,13 @@ Shuya said.
 
 "Next—evidence."
 
+The chief engineer's words echoed in the back of his mind—**if you wrap and record the IO layer, you can replay it anytime.** Then the evidence too must be sleeping somewhere in the records of some layer. That was how the chief engineer designed it. The logs had to be somewhere.
+
 ## Scene 3: Evidence
 
 Four more days later. Late at night at home, Shuya was glued to his notebook screen.
 
-Based on information from Mikoto's former colleague—Mishima—he was analyzing the log format of Cybuster Systems' payment servers. On the surface, "normal transaction delay logs." But extracted under specific conditions, a pattern emerged: 3ms delays inserted at regular intervals.
+Based on information from Mikoto's former colleague—Mishima—he was analyzing the log format of Cybuster Systems' payment servers. In the corner of his desktop, an R&D server system monitor was still open. syslogd, crond, sshd, mcp_server (port 8091)—among the list of processes, mcp_server was the only one unfamiliar to Shuya, but he assumed it was some service R&D was developing and thought nothing more of it. On the surface, "normal transaction delay logs." But extracted under specific conditions, a pattern emerged: 3ms delays inserted at regular intervals.
 
 Shuya created a correlation table of the pattern against the PDF alteration points. Thousands of rows of data in an Excel sheet.
 
@@ -262,7 +264,7 @@ Shuya paused, then said:
 
 "—Deal."
 
-After hanging up, he sat in the dark for a while, rubbing his cold palms against his thighs. The sound of rain tapped against the window glass.
+After hanging up, he sat in the dark for a while. His left hand moved unconsciously, turning the watch crown backward. Free-spinning. The feel of gears with no resistance. He did it three times, then lowered his hand. He rubbed his cold palms against his thighs. The sound of rain tapped against the window glass.
 
 Monitored. His home, his PC, his connection.
 
