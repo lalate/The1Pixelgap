@@ -14,9 +14,13 @@ But the line existed.
 
 Shuya minimized the Eye of God viewer and launched a hex dump tool instead. He opened the raw binaries of the old and new PDFs side by side. Strings of human-unreadable characters lined up in two windows.
 
+Before diving into the raw bytes, he stopped. He had to rule out the simplest explanation first: rendering engine differences. Crystal Reports and DevExpress—the two frameworks didn't render PDFs identically. Font hinting, anti-aliasing, sub-pixel positioning—any of these could produce a trace that looked like a tamper. He spent two hours cross-referencing technical documentation, comparing rendering algorithms. Each source confirmed the same conclusion: a library bug would produce scattered micro-differences across the entire page, not a single isolated byte in a single object. This wasn't engine drift.
+
 He focused on the cross-reference table. An index of the PDF's internal structure. He scrolled through the old PDF's table, comparing it visually against the same positions in the new one.
 
 An hour passed. His eyes blurred. He glanced at his wrist without thinking—his father's mechanical watch showed 1:47 AM. The second hand swept forward, unhurried. He rolled his shoulders and went back to the screen.
+
+On the office's 23-inch monitor, the anomaly had been unmistakable—a raw, visceral presence. Here on his laptop screen, the same data looked almost ordinary. The smaller display muted the difference. He zoomed in. Out. Adjusted the gamma. It was still there—but smaller, quieter. He began to doubt what he had seen in the office.
 
 Two hours. His neck ached.
 
@@ -40,6 +44,8 @@ Shuya straightened his back and covered his face with both hands. Nerves flicker
 "...This isn't coincidence."
 
 His voice faded into the room's damp air.
+
+His first thought was Washizu. The man had the access, the authority to plant something in the middleware. Shuya's former job had taught him that middle managers always protected themselves first. He pulled up what limited access logs he could reach remotely. Washizu's credentials showed nothing unusual. Clean. Either he was uninvolved, or he was far better at covering his tracks than Shuya could verify tonight. He filed the question away and looked at the numbers again.
 
 He reached for his smartphone, opened a notes app, and scribbled down numbers.
 
@@ -158,6 +164,12 @@ Middle column: Delay present/absent.
 Right column: Corresponding PDF form fractional value.
 
 The volume of data was enough to blur his focus. But he kept scrolling. One hour. Two.
+
+At first, the correlation was weak. 0.512. Barely above noise. He adjusted the time window—0.487. Worse. He changed the extraction threshold—0.531. Each number sat squarely in the range of ordinary network jitter. He sat back, staring at the ceiling. He had been wrong. A long shot that had missed. For a long moment, his hand hovered over the mouse, ready to close the sheet.
+
+But he didn't.
+
+He had been filtering by absolute delay. What if the backdoor only triggered on specific transaction types—high-value transfers, cross-border settlements? He refactored the extraction. Ran it again.
 
 And then—2:17 AM.
 
